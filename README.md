@@ -219,5 +219,6 @@ Feedstock Maintainers
 
 * [@baszalmstra](https://github.com/baszalmstra/)
 * [@dschreij](https://github.com/dschreij/)
+* [@h-vetinari](https://github.com/h-vetinari/)
 * [@wolfv](https://github.com/wolfv/)
 
